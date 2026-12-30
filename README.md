@@ -11,7 +11,12 @@ Tady jsou jen hotové instalátory, zdrojový kód veřejný není.
 | Zařízení | Soubor |
 | --- | --- |
 | Windows 10 a 11 (64bitové) | [Farhand-Setup.exe](https://github.com/jakub-lgr/farhand-releases/releases/latest/download/Farhand-Setup.exe) |
-| Android 7 a novější | [Farhand.apk](https://github.com/jakub-lgr/farhand-releases/releases/latest/download/Farhand.apk) |
+| Android 7 a novější, ovládání na dálku | [Farhand.apk](https://github.com/jakub-lgr/farhand-releases/releases/latest/download/Farhand.apk) |
+| Android 7 a novější, jen ukázání obrazovky | [Farhand-Light.apk](https://github.com/jakub-lgr/farhand-releases/releases/latest/download/Farhand-Light.apk) |
+
+**Kterou appku pro Android?** Farhand Light je pro telefon, který se nemá
+ovládat, třeba kvůli bankovnictví. Umí jen ukázat obrazovku a nepotřebuje
+Usnadnění.
 
 Starší verze najdeš v [Releases](https://github.com/jakub-lgr/farhand-releases/releases).
 Soubory `update.txt` a `android.txt` slouží jen automatickým aktualizacím.
@@ -24,14 +29,41 @@ Soubory `update.txt` a `android.txt` slouží jen automatickým aktualizacím.
    adresa a heslo.
 3. Na svém počítači zadej v **Připojit se** tu adresu. Pak buď heslo, nebo pošli
    žádost, kterou někdo u druhého počítače do 60 sekund povolí.
-4. Soubory pošleš tak, že je přetáhneš myší do okna.
+4. Soubory pošleš tak, že je přetáhneš myší do okna. Mezi počítači je jde
+   přetáhnout i z okna ven, k sobě.
+5. Mezi počítači funguje i společná schránka na text a tlačítkem **Pustit
+   zvuk** uslyšíš, co na druhém počítači hraje.
 
 Dokud je někdo připojený, je na ovládaném zařízení lišta s jeho jménem
 a tlačítkem **Odpojit**.
 
-**Android:** po instalaci zapni Farhand v Usnadnění, appka tě tím provede.
+**Farhand pro Android:** po instalaci zapni Farhand v Usnadnění, appka tě tím provede.
 Sdílení obrazovky musí člověk u zařízení při připojení potvrdit. Z Androidu se
 jinam připojit nejde.
+
+## Farhand Light
+
+Zelená ikona. Kdo se připojí, obrazovku jen vidí: nemůže klepat, psát ani
+posílat soubory. Na počítači musí být Farhand 0.4.0 nebo novější.
+
+Jednou ho nastaví ten, kdo pomáhá, v **Nastavení** appky (za zámkem telefonu):
+
+1. **Domácí Wi‑Fi.** Jinde se k telefonu nikdo nepřipojí. Název jiné Wi‑Fi jde
+   napsat ručně, když telefon nastavuješ jinde, než se bude používat. Android
+   kvůli názvu Wi‑Fi chce povolení přesné polohy a zapnutou polohu, samotnou
+   polohu Farhand nečte.
+2. **Povolené počítače.** Klepni na **Přidat počítač**, připoj se z něj adresou
+   a heslem z telefonu a na telefonu ho potvrď. Ostatní počítače se nepřipojí
+   ani se správným heslem.
+
+Pak už stačí:
+
+1. Otevřít na telefonu Farhand Light a říct adresu, která je na něm velkým písmem.
+2. Připojit se na ni z povoleného počítače.
+3. Na telefonu potvrdit sdílení obrazovky.
+
+Připojit se jde, jen dokud je appka otevřená, nejdéle 15 minut. Sdílení ukončí
+odpojení, ztráta Wi‑Fi nebo hodina provozu.
 
 ## Když se nejde připojit
 
@@ -45,12 +77,14 @@ jinam připojit nejde.
 ## Aktualizace a odinstalace
 
 Nové verze se hledají a instalují samy, na starším Androidu po potvrzení.
-Zkontrolovat je můžeš v aplikaci. Na Windows Farhand odinstaluješ v Nastavení
+Zkontrolovat je můžeš v aplikaci. **Farhand Light se sám neaktualizuje:** stáhni
+nový soubor a nainstaluj ho přes starou verzi, nastavení zůstane. Na Windows Farhand odinstaluješ v Nastavení
 systému mezi aplikacemi, na Androidu jako každou jinou appku.
 
 ---
 
 **In English:** Farhand is simple remote help for your home network. Control
 another Windows PC or an Android device from your Windows PC, directly and
-encrypted, with no outside servers. Download the installer above; the app is in
+encrypted, with no outside servers. Farhand Light is a separate Android app that
+only shows the screen and cannot be controlled. Download the installer above; the app is in
 Czech and English. The source code is not public.
